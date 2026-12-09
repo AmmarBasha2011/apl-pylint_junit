@@ -1,20 +1,20 @@
 {
-  "name": "pylint_junit",
-  "package": "pylint_junit",
-  "version": "1.0.0",
-  "title": "مكتبة pylint_junit — مكتبة pylint_junit للغة APL للغة APL",
-  "description": "مكتبة pylint_junit للغة APL. كلمات عربية للغة APL تلف حزمة pylint_junit.",
-  "entry": "pylint_junit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylint_junit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylint_junit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylint_junit"
+ "name": "pylint_junit",
+ "package": "pylint_junit",
+ "version": "1.0.0",
+ "title": "مكتبة pylint_junit للغة APL",
+ "description": "مكتبة pylint_junit للغة APL. كلمات عربية للغة APL تلف حزمة pylint_junit.",
+ "entry": "pylint_junit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylint_junit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylint_junit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylint_junit"
 }
