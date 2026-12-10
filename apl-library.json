@@ -3,7 +3,7 @@
  "package": "pylint_junit",
  "version": "1.0.0",
  "title": "مكتبة pylint_junit للغة APL",
- "description": "مكتبة pylint_junit للغة APL. كلمات عربية للغة APL تلف حزمة pylint_junit.",
+ "description": "إخراج تقارير pylint بصيغة JUnit بأسماء عربية: الرسائل والملخصات.",
  "entry": "pylint_junit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
